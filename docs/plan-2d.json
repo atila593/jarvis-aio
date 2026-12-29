@@ -1,0 +1,20 @@
+{
+  "1f": {
+    "label": "Rez-de-chaussée",
+    "viewBox": "0 0 1000 600",
+    "rooms": [
+      { "name": "Chambre 1", "x": 0, "y": 0, "w": 250, "h": 200, "type": "room" },
+      { "name": "Chambre 2", "x": 250, "y": 0, "w": 250, "h": 200, "type": "room" },
+      { "name": "Chambre 3", "x": 500, "y": 0, "w": 250, "h": 200, "type": "room" },
+      { "name": "Entrée", "x": 0, "y": 200, "w": 250, "h": 150, "type": "room" },
+      { "name": "Salle d'eau", "x": 250, "y": 200, "w": 150, "h": 150, "type": "bath" },
+      { "name": "WC", "x": 400, "y": 200, "w": 100, "h": 150, "type": "bath" },
+      { "name": "Couloir", "x": 500, "y": 200, "w": 100, "h": 150, "type": "room" },
+      { "name": "Cuisine", "x": 600, "y": 200, "w": 150, "h": 400, "type": "room" },
+      { "name": "Garage", "x": 750, "y": 200, "w": 250, "h": 400, "type": "room" },
+      { "name": "Séjour", "x": 0, "y": 350, "w": 250, "h": 250, "type": "room" },
+      { "name": "Salle à manger", "x": 250, "y": 350, "w": 350, "h": 250, "type": "room" }
+    ],
+    "labels": []
+  }
+}

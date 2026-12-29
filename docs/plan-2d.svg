@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="100" y="42" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#111827">Plan 2D approximatif</text>
+  <g transform="translate(100 80)">
+    <rect x="0" y="0" width="250" height="200" fill="#dbeafe"/>
+    <rect x="250" y="0" width="250" height="200" fill="#dbeafe"/>
+    <rect x="500" y="0" width="250" height="200" fill="#dbeafe"/>
+    <rect x="0" y="200" width="250" height="150" fill="#fef3c7"/>
+    <rect x="250" y="200" width="150" height="150" fill="#cffafe"/>
+    <rect x="400" y="200" width="100" height="150" fill="#cffafe"/>
+    <rect x="500" y="200" width="100" height="150" fill="#f1f5f9"/>
+    <rect x="600" y="200" width="150" height="400" fill="#dcfce7"/>
+    <rect x="750" y="200" width="250" height="400" fill="#e2e8f0"/>
+    <rect x="0" y="350" width="250" height="250" fill="#fef3c7"/>
+    <rect x="250" y="350" width="350" height="250" fill="#fce7f3"/>
+
+    <g font-family="Arial, sans-serif" text-anchor="middle" fill="#111827">
+      <text x="125" y="105" font-size="22">Chambre 1</text>
+      <text x="375" y="105" font-size="22">Chambre 2</text>
+      <text x="625" y="105" font-size="22">Chambre 3</text>
+      <text x="125" y="280" font-size="20">Entrée</text>
+      <text x="325" y="270" font-size="16">Salle d'eau</text>
+      <text x="450" y="270" font-size="16">WC</text>
+      <text x="550" y="270" font-size="14">Couloir</text>
+      <text x="675" y="410" font-size="20" transform="rotate(90 675 410)">Cuisine</text>
+      <text x="875" y="410" font-size="22">Garage</text>
+      <text x="125" y="480" font-size="22">Séjour</text>
+      <text x="425" y="480" font-size="22">Salle à manger</text>
+    </g>
+
+    <g fill="none" stroke="#4b5563" stroke-width="4">
+      <path d="M0 0 H750 V200 H1000 V600 H0 Z" stroke="#1f2937" stroke-width="8"/>
+      <path d="M0 200 H1000"/>
+      <path d="M250 0 V600"/>
+      <path d="M500 0 V200"/>
+      <path d="M750 0 V600"/>
+      <path d="M400 200 V350"/>
+      <path d="M500 200 V350"/>
+      <path d="M600 200 V600"/>
+      <path d="M0 350 H250"/>
+      <path d="M250 350 H600"/>
+    </g>
+
+    <g stroke="#f8fafc" stroke-width="10" fill="none">
+      <path d="M80 200 H130"/>
+      <path d="M330 200 H380"/>
+      <path d="M580 200 H630"/>
+      <path d="M100 350 H150"/>
+      <path d="M280 350 H330"/>
+      <path d="M420 350 H460"/>
+      <path d="M520 350 H560"/>
+      <path d="M600 420 V470"/>
+      <path d="M750 420 V470"/>
+      <path d="M0 250 V300"/>
+    </g>
+    <g stroke="#6b7280" stroke-width="2" fill="none">
+      <path d="M80 200 V150 A50 50 0 0 1 130 200"/>
+      <path d="M330 200 V150 A50 50 0 0 1 380 200"/>
+      <path d="M580 200 V150 A50 50 0 0 1 630 200"/>
+      <path d="M100 350 V300 A50 50 0 0 1 150 350"/>
+      <path d="M280 350 V300 A50 50 0 0 1 330 350"/>
+      <path d="M420 350 V310 A40 40 0 0 1 460 350"/>
+      <path d="M520 350 V310 A40 40 0 0 1 560 350"/>
+      <path d="M600 420 H550 A50 50 0 0 1 600 470"/>
+      <path d="M750 420 H800 A50 50 0 0 1 750 470"/>
+      <path d="M0 250 H50 A50 50 0 0 1 0 300"/>
+    </g>
+
+    <g stroke="#38bdf8" stroke-width="7">
+      <path d="M45 0 H145"/>
+      <path d="M175 0 H225"/>
+      <path d="M295 0 H395"/>
+      <path d="M425 0 H475"/>
+      <path d="M545 0 H645"/>
+      <path d="M675 0 H725"/>
+      <path d="M45 600 H145"/>
+      <path d="M300 600 H450"/>
+      <path d="M800 600 H950"/>
+    </g>
+  </g>
+  <text x="100" y="725" font-family="Arial, sans-serif" font-size="16" fill="#4b5563">Version 2D simplifiée d'après le rendu 3D — sans échelle. Les noms des pièces sont à adapter aux zones Home Assistant.</text>
+</svg>
